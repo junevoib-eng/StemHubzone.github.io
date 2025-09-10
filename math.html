@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STEMhub — Math</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">STEMhub</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="math.html" class="active">Math</a>
+      <a href="science.html">Science</a>
+      <a href="tools.html">Tools</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>General Mathematics</h1>
+
+    <section>
+      <h2>Reviewer Topics</h2>
+      <ul>
+        <li><b>Algebra:</b> Equations, polynomials, factoring.</li>
+        <li><b>Geometry:</b> Shapes, angles, area & perimeter.</li>
+        <li><b>Trigonometry:</b> Sine, cosine, tangent, unit circle.</li>
+        <li><b>Statistics:</b> Mean, median, mode, probability basics.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Interactive Tools</h2>
+
+      <div class="tool">
+        <h3>Basic Calculator</h3>
+        <input id="calc-a" type="number" placeholder="First number" />
+        <input id="calc-b" type="number" placeholder="Second number" />
+        <select id="calc-op">
+          <option value="+">+</option>
+          <option value="-">−</option>
+          <option value="*">×</option>
+          <option value="/">÷</option>
+        </select>
+        <button onclick="basicCalc()">Calculate</button>
+        <div id="calc-result"></div>
+      </div>
+
+      <div class="tool">
+        <h3>Area & Perimeter</h3>
+        <input id="rect-w" type="number" placeholder="Rectangle width" />
+        <input id="rect-h" type="number" placeholder="Rectangle height" />
+        <button onclick="rectangleCalc()">Compute Rectangle</button>
+        <div id="rect-result"></div>
+
+        <input id="circle-r" type="number" placeholder="Circle radius" />
+        <button onclick="circleCalc()">Compute Circle</button>
+        <div id="circle-result"></div>
+      </div>
+
+      <div class="tool">
+        <h3>Percentage Calculator</h3>
+        <input id="perc-part" type="number" placeholder="Part value" />
+        <input id="perc-whole" type="number" placeholder="Whole value" />
+        <button onclick="percentCalc()">Calculate Percentage</button>
+        <div id="perc-result"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> STEMhub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

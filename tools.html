@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STEMhub — Tools</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">STEMhub</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="math.html">Math</a>
+      <a href="science.html">Science</a>
+      <a href="tools.html" class="active">Tools</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Tools</h1>
+
+    <div class="tool">
+      <h3>BMI Calculator</h3>
+      <input id="bmi-weight" type="number" placeholder="Weight (kg)" />
+      <input id="bmi-height" type="number" placeholder="Height (cm)" />
+      <button onclick="bmiCalc()">Compute BMI</button>
+      <div id="bmi-result"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> STEMhub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

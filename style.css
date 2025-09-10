@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f1724;
+  color: #e6eef6;
+}
+
+header {
+  background: #0b1220;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .brand {
+  font-weight: bold;
+  font-size: 20px;
+  color: #06b6d4;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #94a3b8;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+  color: #06b6d4;
+}
+
+main {
+  padding: 20px;
+}
+
+.tool {
+  margin: 15px 0;
+  padding: 10px;
+  background: #162237;
+  border-radius: 10px;
+}
+
+input,
+select,
+button {
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background: #06b6d4;
+  color: #021123;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+footer {
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px;
+  border-top: 1px solid #2c3e50;
+  color: #94a3b8;
+}
